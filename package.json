@@ -1,0 +1,14 @@
+{
+  "name": "yt-sync-player",
+  "version": "1.0.0",
+  "description": "Realtime YouTube sync player with Socket.io",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
